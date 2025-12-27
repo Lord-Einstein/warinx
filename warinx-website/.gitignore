@@ -1,0 +1,371 @@
+# ============================================
+# WARINX - Fichier .gitignore
+# ============================================
+
+# ============================================
+# SYSTÈME D'EXPLOITATION
+# ============================================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# ============================================
+# IDE & ÉDITEURS
+# ============================================
+
+# Visual Studio Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+.history/
+
+# JetBrains (PhpStorm, WebStorm, etc.)
+.idea/
+*.iml
+*.iws
+*.ipr
+.idea_modules/
+out/
+.idea/**/workspace.xml
+.idea/**/tasks.xml
+.idea/**/usage.statistics.xml
+.idea/**/dictionaries
+.idea/**/shelf
+
+# Sublime Text
+*.sublime-workspace
+*.sublime-project
+.sublime-project
+.sublime-workspace
+
+# Atom
+.atom/
+
+# Notepad++
+*.bak
+
+# Vim
+[._]*.s[a-v][a-z]
+[._]*.sw[a-p]
+[._]s[a-rt-v][a-z]
+[._]ss[a-gi-z]
+[._]sw[a-p]
+Session.vim
+Sessionx.vim
+.netrwhist
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+
+# ============================================
+# NODE.JS & NPM
+# ============================================
+
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+
+# Package managers
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Build outputs
+dist/
+build/
+.cache/
+.parcel-cache/
+.next/
+out/
+
+# Testing
+coverage/
+.nyc_output/
+
+# Misc
+.npm
+.eslintcache
+.stylelintcache
+.node_repl_history
+*.tgz
+.yarn-integrity
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# ============================================
+# FICHIERS DE CONFIGURATION SENSIBLES
+# ============================================
+
+# Variables d'environnement
+.env
+.env.*
+!.env.example
+.env.backup
+
+# Clés API et secrets
+secrets/
+*.key
+*.pem
+*.cer
+*.p12
+*.pfx
+config/secrets.json
+config/database.yml
+
+# ============================================
+# COMPILATION & BUILD
+# ============================================
+
+# CSS préprocesseurs
+*.css.map
+*.sass.map
+*.scss.map
+.sass-cache/
+
+# JavaScript minifié
+*.min.js
+*.min.css
+*.bundle.js
+
+# Build folders
+dist/
+build/
+out/
+public/build/
+public/dist/
+
+# Webpack
+.webpack/
+
+# ============================================
+# ASSETS TEMPORAIRES
+# ============================================
+
+# Images temporaires
+assets/images/temp/
+assets/images/cache/
+*.tmp
+*.temp
+
+# Fichiers de sauvegarde
+*.bak
+*.backup
+*.old
+*.orig
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# ============================================
+# DÉPENDANCES & VENDORS
+# ============================================
+
+# Bower (si utilisé)
+bower_components/
+
+# Composer (pour future migration PHP)
+vendor/
+composer.lock
+
+# ============================================
+# BASES DE DONNÉES
+# ============================================
+
+# SQLite
+*.sqlite
+*.sqlite3
+*.db
+
+# MySQL dumps
+*.sql
+*.sql.gz
+
+# ============================================
+# SERVEURS & DÉPLOIEMENT
+# ============================================
+
+# Apache
+.htaccess.local
+
+# Nginx
+nginx.conf.local
+
+# Fichiers de déploiement
+deploy.sh
+.deploy/
+.ftpconfig
+.ftppass
+
+# Docker (pour future utilisation)
+docker-compose.override.yml
+.dockerignore
+
+# ============================================
+# TESTS & QUALITÉ CODE
+# ============================================
+
+# Tests
+tests/coverage/
+tests/output/
+phpunit.xml
+.phpunit.result.cache
+
+# Code coverage
+coverage/
+*.cover
+*.coverage
+htmlcov/
+.coverage
+.coverage.*
+
+# ============================================
+# DOCUMENTATION GÉNÉRÉE
+# ============================================
+
+# JSDoc
+docs/jsdoc/
+jsdoc/
+
+# PHPDoc (pour future migration)
+docs/phpdoc/
+phpdoc/
+
+# ============================================
+# OPTIMISATION & COMPRESSION
+# ============================================
+
+# Images optimisées
+assets/images/optimized/.cache/
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+
+# ============================================
+# CMS & FRAMEWORKS (PRÉPARATION FUTURE)
+# ============================================
+
+# Symfony (pour migration future)
+/var/
+/vendor/
+/public/bundles/
+/.env.local
+/.env.local.php
+/.env.*.local
+/config/secrets/prod/prod.decrypt.private.php
+/public/uploads/
+/var/
+
+# Laravel (pour migration future)
+/node_modules
+/public/hot
+/public/storage
+/storage/*.key
+/vendor
+.env
+.env.backup
+.phpunit.result.cache
+npm-debug.log
+yarn-error.log
+
+# ============================================
+# FICHIERS PERSONNELS
+# ============================================
+
+# Notes personnelles
+TODO.md
+NOTES.md
+notes/
+personal/
+
+# Fichiers de recherche
+.grep_history
+
+# ============================================
+# TEMPORAIRES & DIVERS
+# ============================================
+
+# Fichiers temporaires
+tmp/
+temp/
+*.tmp
+*.temp
+*.swp
+*.swo
+
+# Caches génériques
+.cache/
+cache/
+
+# ============================================
+# À INCLURE EXPLICITEMENT
+# ============================================
+
+# Forcer l'inclusion de certains fichiers
+!.gitkeep
+!.htaccess
+!.editorconfig
+!.prettierrc
+!.eslintrc.json

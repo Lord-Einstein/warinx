@@ -1,0 +1,281 @@
+/* ============================================
+   WARINX - Design System Variables CSS
+   Version: 1.0.0
+   Dernière mise à jour: 2025
+   ============================================ */
+
+/* ============================================
+   COULEURS PRINCIPALES - MODE LIGHT
+   ============================================ */
+:root {
+  /* Couleurs de marque */
+  --primary-purple: #7C3AED;
+  --primary-purple-dark: #6D28D9;
+  --primary-purple-light: #8B5CF6;
+  --primary-purple-lighter: #A78BFA;
+  
+  --secondary-pink: #EC4899;
+  --secondary-pink-dark: #DB2777;
+  --secondary-pink-light: #F472B6;
+  
+  --accent-cyan: #06B6D4;
+  --accent-cyan-dark: #0891B2;
+  --accent-cyan-light: #22D3EE;
+  
+  --accent-orange: #F97316;
+  --accent-orange-dark: #EA580C;
+  --accent-orange-light: #FB923C;
+  
+  /* Nuances de violet pour les backgrounds */
+  --purple-gradient-start: #7C3AED;
+  --purple-gradient-end: #5B21B6;
+  --purple-glow: rgba(124, 58, 237, 0.4);
+  
+  /* Backgrounds sombres */
+  --bg-dark-primary: #0F0A1E;
+  --bg-dark-secondary: #1A1132;
+  --bg-dark-tertiary: #241847;
+  --bg-dark-card: #1E1338;
+  --bg-dark-elevated: #2A1F4D;
+  
+  /* Backgrounds clairs (mode light) */
+  --bg-light-primary: #FFFFFF;
+  --bg-light-secondary: #F9FAFB;
+  --bg-light-tertiary: #F3F4F6;
+  --bg-light-card: #FFFFFF;
+  --bg-light-elevated: #F9FAFB;
+  
+  /* Couleurs de texte - Mode Dark */
+  --text-primary: #FFFFFF;
+  --text-secondary: #E5E7EB;
+  --text-tertiary: #D1D5DB;
+  --text-muted: #9CA3AF;
+  --text-disabled: #6B7280;
+  
+  /* Bordures */
+  --border-primary: rgba(124, 58, 237, 0.3);
+  --border-secondary: rgba(255, 255, 255, 0.1);
+  --border-light: rgba(255, 255, 255, 0.05);
+  
+  /* États interactifs */
+  --hover-overlay: rgba(124, 58, 237, 0.1);
+  --active-overlay: rgba(124, 58, 237, 0.2);
+  --focus-ring: rgba(124, 58, 237, 0.5);
+  
+  /* Ombres */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.5);
+  --shadow-xl: 0 20px 25px rgba(0, 0, 0, 0.6);
+  --shadow-glow: 0 0 20px var(--purple-glow);
+  --shadow-glow-intense: 0 0 40px var(--purple-glow);
+  
+  /* Dégradés */
+  --gradient-primary: linear-gradient(135deg, var(--primary-purple) 0%, var(--purple-gradient-end) 100%);
+  --gradient-secondary: linear-gradient(135deg, var(--secondary-pink) 0%, var(--primary-purple) 100%);
+  --gradient-accent: linear-gradient(135deg, var(--accent-cyan) 0%, var(--primary-purple) 100%);
+  --gradient-hero: linear-gradient(180deg, var(--bg-dark-primary) 0%, var(--bg-dark-secondary) 100%);
+  
+  /* Couleurs fonctionnelles */
+  --success: #10B981;
+  --success-light: #34D399;
+  --success-dark: #059669;
+  
+  --warning: #F59E0B;
+  --warning-light: #FBBF24;
+  --warning-dark: #D97706;
+  
+  --error: #EF4444;
+  --error-light: #F87171;
+  --error-dark: #DC2626;
+  
+  --info: #3B82F6;
+  --info-light: #60A5FA;
+  --info-dark: #2563EB;
+}
+
+/* ============================================
+   MODE DARK (par défaut)
+   ============================================ */
+:root,
+[data-theme="dark"] {
+  --bg-primary: var(--bg-dark-primary);
+  --bg-secondary: var(--bg-dark-secondary);
+  --bg-tertiary: var(--bg-dark-tertiary);
+  --bg-card: var(--bg-dark-card);
+  --bg-elevated: var(--bg-dark-elevated);
+  
+  --text-color-primary: var(--text-primary);
+  --text-color-secondary: var(--text-secondary);
+  --text-color-tertiary: var(--text-tertiary);
+  --text-color-muted: var(--text-muted);
+}
+
+/* ============================================
+   MODE LIGHT
+   ============================================ */
+[data-theme="light"] {
+  --bg-primary: var(--bg-light-primary);
+  --bg-secondary: var(--bg-light-secondary);
+  --bg-tertiary: var(--bg-light-tertiary);
+  --bg-card: var(--bg-light-card);
+  --bg-elevated: var(--bg-light-elevated);
+  
+  --text-color-primary: #111827;
+  --text-color-secondary: #374151;
+  --text-color-tertiary: #4B5563;
+  --text-color-muted: #6B7280;
+  
+  --border-primary: rgba(124, 58, 237, 0.2);
+  --border-secondary: rgba(0, 0, 0, 0.1);
+  --border-light: rgba(0, 0, 0, 0.05);
+  
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.15);
+  --shadow-xl: 0 20px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* ============================================
+   TYPOGRAPHIE
+   ============================================ */
+:root {
+  /* Familles de polices */
+  --font-primary: 'Inter', 'Segoe UI', 'Roboto', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-heading: 'Poppins', 'Inter', sans-serif;
+  --font-mono: 'Fira Code', 'Courier New', monospace;
+  
+  /* Tailles de police - Scale typographique */
+  --text-xs: 0.75rem;      /* 12px */
+  --text-sm: 0.875rem;     /* 14px */
+  --text-base: 1rem;       /* 16px */
+  --text-lg: 1.125rem;     /* 18px */
+  --text-xl: 1.25rem;      /* 20px */
+  --text-2xl: 1.5rem;      /* 24px */
+  --text-3xl: 1.875rem;    /* 30px */
+  --text-4xl: 2.25rem;     /* 36px */
+  --text-5xl: 3rem;        /* 48px */
+  --text-6xl: 3.75rem;     /* 60px */
+  --text-7xl: 4.5rem;      /* 72px */
+  
+  /* Poids de police */
+  --font-light: 300;
+  --font-normal: 400;
+  --font-medium: 500;
+  --font-semibold: 600;
+  --font-bold: 700;
+  --font-extrabold: 800;
+  
+  /* Hauteur de ligne */
+  --leading-none: 1;
+  --leading-tight: 1.25;
+  --leading-snug: 1.375;
+  --leading-normal: 1.5;
+  --leading-relaxed: 1.625;
+  --leading-loose: 2;
+  
+  /* Espacement des lettres */
+  --tracking-tighter: -0.05em;
+  --tracking-tight: -0.025em;
+  --tracking-normal: 0;
+  --tracking-wide: 0.025em;
+  --tracking-wider: 0.05em;
+  --tracking-widest: 0.1em;
+}
+
+/* ============================================
+   ESPACEMENTS
+   ============================================ */
+:root {
+  --space-0: 0;
+  --space-1: 0.25rem;    /* 4px */
+  --space-2: 0.5rem;     /* 8px */
+  --space-3: 0.75rem;    /* 12px */
+  --space-4: 1rem;       /* 16px */
+  --space-5: 1.25rem;    /* 20px */
+  --space-6: 1.5rem;     /* 24px */
+  --space-8: 2rem;       /* 32px */
+  --space-10: 2.5rem;    /* 40px */
+  --space-12: 3rem;      /* 48px */
+  --space-16: 4rem;      /* 64px */
+  --space-20: 5rem;      /* 80px */
+  --space-24: 6rem;      /* 96px */
+  --space-32: 8rem;      /* 128px */
+  --space-40: 10rem;     /* 160px */
+  --space-48: 12rem;     /* 192px */
+  --space-64: 16rem;     /* 256px */
+}
+
+/* ============================================
+   BORDURES & RAYONS
+   ============================================ */
+:root {
+  --radius-none: 0;
+  --radius-sm: 0.25rem;    /* 4px */
+  --radius-base: 0.5rem;   /* 8px */
+  --radius-md: 0.75rem;    /* 12px */
+  --radius-lg: 1rem;       /* 16px */
+  --radius-xl: 1.5rem;     /* 24px */
+  --radius-2xl: 2rem;      /* 32px */
+  --radius-full: 9999px;
+  
+  --border-width-0: 0;
+  --border-width-1: 1px;
+  --border-width-2: 2px;
+  --border-width-4: 4px;
+}
+
+/* ============================================
+   TRANSITIONS & ANIMATIONS
+   ============================================ */
+:root {
+  --transition-fast: 150ms;
+  --transition-base: 250ms;
+  --transition-slow: 350ms;
+  --transition-slower: 500ms;
+  
+  --ease-in: cubic-bezier(0.4, 0, 1, 1);
+  --ease-out: cubic-bezier(0, 0, 0.2, 1);
+  --ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-bounce: cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+/* ============================================
+   Z-INDEX
+   ============================================ */
+:root {
+  --z-base: 0;
+  --z-dropdown: 100;
+  --z-sticky: 200;
+  --z-fixed: 300;
+  --z-modal-backdrop: 400;
+  --z-modal: 500;
+  --z-popover: 600;
+  --z-tooltip: 700;
+  --z-notification: 800;
+  --z-max: 999;
+}
+
+/* ============================================
+   BREAKPOINTS (pour référence JavaScript)
+   ============================================ */
+:root {
+  --breakpoint-xs: 0px;
+  --breakpoint-sm: 576px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 992px;
+  --breakpoint-xl: 1200px;
+  --breakpoint-2xl: 1400px;
+}
+
+/* ============================================
+   CONTENEURS
+   ============================================ */
+:root {
+  --container-xs: 540px;
+  --container-sm: 720px;
+  --container-md: 960px;
+  --container-lg: 1140px;
+  --container-xl: 1320px;
+  --container-2xl: 1536px;
+}
